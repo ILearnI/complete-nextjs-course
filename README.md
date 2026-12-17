@@ -40,6 +40,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 33. Testing the Data Layer | [start](chapters/33-testing-the-data-layer/start) | [end](chapters/33-testing-the-data-layer/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-33/) |
 | 34. Authentication Fundamentals and Sign-up | [start](chapters/34-authentication-fundamentals-and-sign-up/start) | [end](chapters/34-authentication-fundamentals-and-sign-up/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-34/) |
 | 35. Sessions, Login and Route Protection | [start](chapters/35-sessions-login-and-route-protection/start) | [end](chapters/35-sessions-login-and-route-protection/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-35/) |
+| 36. Roles, Social Login and Hardening | [start](chapters/36-roles-social-login-and-hardening/start) | [end](chapters/36-roles-social-login-and-hardening/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-36/) |
 
 More chapters are added as the course is published.
 
