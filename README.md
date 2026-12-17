@@ -42,6 +42,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 35. Sessions, Login and Route Protection | [start](chapters/35-sessions-login-and-route-protection/start) | [end](chapters/35-sessions-login-and-route-protection/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-35/) |
 | 36. Roles, Social Login and Hardening | [start](chapters/36-roles-social-login-and-hardening/start) | [end](chapters/36-roles-social-login-and-hardening/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-36/) |
 | 37. Testing Authentication | [start](chapters/37-testing-authentication/start) | [end](chapters/37-testing-authentication/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-37/) |
+| 38. Mini-Project: Accounts and Saved Trails | [start](chapters/38-mini-project-accounts-and-saved-trails/start) | [end](chapters/38-mini-project-accounts-and-saved-trails/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-38/) |
 
 More chapters are added as the course is published.
 
