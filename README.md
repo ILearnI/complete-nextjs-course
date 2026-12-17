@@ -57,6 +57,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 50. Mini-Project: Launch-Ready Pages | [start](chapters/50-mini-project-launch-ready-pages/start) | [end](chapters/50-mini-project-launch-ready-pages/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-50/) |
 | 51. End-to-End Testing with Playwright | [start](chapters/51-end-to-end-testing-with-playwright/start) | [end](chapters/51-end-to-end-testing-with-playwright/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-51/) |
 | 52. Quality in CI | [start](chapters/52-quality-in-ci/start) | [end](chapters/52-quality-in-ci/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-52/) |
+| 53. Mini-Project: Test-Driven Feature | [start](chapters/53-mini-project-test-driven-feature/start) | [end](chapters/53-mini-project-test-driven-feature/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-53/) |
 
 More chapters are added as the course is published.
 
