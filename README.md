@@ -51,6 +51,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 44. Router Cache and Production Caching | [start](chapters/44-router-cache-and-production-caching/start) | [end](chapters/44-router-cache-and-production-caching/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-44/) |
 | 45. Testing Caching and Rendering | [start](chapters/45-testing-caching-and-rendering/start) | [end](chapters/45-testing-caching-and-rendering/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-45/) |
 | 46. Metadata and SEO | [start](chapters/46-metadata-and-seo/start) | [end](chapters/46-metadata-and-seo/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-46/) |
+| 47. Internationalization and Accessibility | [start](chapters/47-internationalization-and-accessibility/start) | [end](chapters/47-internationalization-and-accessibility/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-47/) |
 
 More chapters are added as the course is published.
 
