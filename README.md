@@ -59,6 +59,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 52. Quality in CI | [start](chapters/52-quality-in-ci/start) | [end](chapters/52-quality-in-ci/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-52/) |
 | 53. Mini-Project: Test-Driven Feature | [start](chapters/53-mini-project-test-driven-feature/start) | [end](chapters/53-mini-project-test-driven-feature/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-53/) |
 | 54. Realtime Updates | [start](chapters/54-realtime-updates/start) | [end](chapters/54-realtime-updates/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-54/) |
+| 55. AI Features | [start](chapters/55-ai-features/start) | [end](chapters/55-ai-features/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-55/) |
 
 More chapters are added as the course is published.
 
