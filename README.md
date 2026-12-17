@@ -18,6 +18,8 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 11. Libraries, Secrets and Boundaries | [start](chapters/11-libraries-secrets-and-boundaries/start) | [end](chapters/11-libraries-secrets-and-boundaries/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-11/) |
 | 12. Mini-Project: Interactive Trail Cards | [start](chapters/12-mini-project-interactive-trail-cards/start) | [end](chapters/12-mini-project-interactive-trail-cards/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-12/) |
 | 13. Styling with Tailwind 4 | [start](chapters/13-styling-with-tailwind-4/start) | [end](chapters/13-styling-with-tailwind-4/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-13/) |
+| 14. Fonts, Images and Icons | [start](chapters/14-fonts-images-and-icons/start) | [end](chapters/14-fonts-images-and-icons/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-14/) |
+| 15. CSS Modules and the UI Kit | [start](chapters/15-css-modules-and-the-ui-kit/start) | [end](chapters/15-css-modules-and-the-ui-kit/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-15/) |
 
 More chapters are added as the course is published.
 
