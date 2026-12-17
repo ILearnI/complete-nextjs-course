@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.filterable[data-filter="Easy"] [data-level]:not([data-level="Easy"]),
+.filterable[data-filter="Moderate"] [data-level]:not([data-level="Moderate"]),
+.filterable[data-filter="Hard"] [data-level]:not([data-level="Hard"]) {
+  display: none;
+}
