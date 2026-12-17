@@ -1,0 +1,18 @@
+"use server";
+
+import { updateTag } from "next/cache";
+import { createReview } from "@/dal/reviews";
+
+export async function postReview(formData) {
+  const slug = String(formData.get("slug"));
+  const rating = Number(formData.get("rating"));
+  const text = String(formData.get("text") ?? "").trim();
+  // The same rules as the review schema
+  if (!Number.isInteger(rating) || rating < 1 || rating > 5) return;
+  if (text.length < 10 || text.length > 400) return;
+  const saved = await createReview({ slug, rating, text });
+  if (!saved) return;
+  // Expire what depends on the reviews
+  updateTag("reviews");
+  updateTag(`reviews-${slug}`);
+}
