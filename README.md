@@ -22,6 +22,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 15. CSS Modules and the UI Kit | [start](chapters/15-css-modules-and-the-ui-kit/start) | [end](chapters/15-css-modules-and-the-ui-kit/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-15/) |
 | 16. Mini-Project: The Trail Browser | [start](chapters/16-mini-project-the-trail-browser/start) | [end](chapters/16-mini-project-the-trail-browser/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-16/) |
 | 17. Testing Foundations | [start](chapters/17-testing-foundations/start) | [end](chapters/17-testing-foundations/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-17/) |
+| 18. Fetching and Rendering Modes | [start](chapters/18-fetching-and-rendering-modes/start) | [end](chapters/18-fetching-and-rendering-modes/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-18/) |
 
 More chapters are added as the course is published.
 
