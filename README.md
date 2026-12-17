@@ -55,6 +55,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 48. Measuring Performance | [start](chapters/48-measuring-performance/start) | [end](chapters/48-measuring-performance/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-48/) |
 | 49. Optimizing Performance | [start](chapters/49-optimizing-performance/start) | [end](chapters/49-optimizing-performance/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-49/) |
 | 50. Mini-Project: Launch-Ready Pages | [start](chapters/50-mini-project-launch-ready-pages/start) | [end](chapters/50-mini-project-launch-ready-pages/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-50/) |
+| 51. End-to-End Testing with Playwright | [start](chapters/51-end-to-end-testing-with-playwright/start) | [end](chapters/51-end-to-end-testing-with-playwright/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-51/) |
 
 More chapters are added as the course is published.
 
