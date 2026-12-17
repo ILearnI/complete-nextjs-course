@@ -1,0 +1,21 @@
+import NavLink from "./NavLink";
+
+const links = [
+  { href: "/", label: "Trailhead" },
+  { href: "/trails", label: "Trails" },
+  { href: "/conditions", label: "Conditions" },
+  { href: "/guides/getting-started", label: "Guides" },
+  { href: "/about", label: "About" },
+];
+
+export default function SiteHeader() {
+  return (
+    <header className="flex gap-6 border-b px-8 py-3 font-medium">
+      {links.map((link) => (
+        <NavLink key={link.href} href={link.href}>
+          {link.label}
+        </NavLink>
+      ))}
+    </header>
+  );
+}
