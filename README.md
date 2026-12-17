@@ -37,6 +37,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 30. Drizzle Setup and Schemas | [start](chapters/30-drizzle-setup-and-schemas/start) | [end](chapters/30-drizzle-setup-and-schemas/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-30/) |
 | 31. Querying and Changing Data | [start](chapters/31-querying-and-changing-data/start) | [end](chapters/31-querying-and-changing-data/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-31/) |
 | 32. A Production-Ready Data Layer | [start](chapters/32-a-production-ready-data-layer/start) | [end](chapters/32-a-production-ready-data-layer/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-32/) |
+| 33. Testing the Data Layer | [start](chapters/33-testing-the-data-layer/start) | [end](chapters/33-testing-the-data-layer/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-33/) |
 
 More chapters are added as the course is published.
 
