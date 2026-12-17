@@ -1,0 +1,26 @@
+# Complete Next.js: From Development to Production Testing
+
+The code from the video course, one folder per chapter. Each chapter folder has a README with what the chapter starts from and what it ends with.
+
+## Code by chapter
+
+| Chapter | Start code | End code | Commands |
+|---|---|---|---|
+| 2. Getting Started | none, you create the project in lesson 2 | [end](chapters/02-getting-started/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-02/) |
+
+More chapters are added as the course is published.
+
+## Run a chapter's code
+
+You need a recent version of Node.js (run `node -v` to check it). Open a terminal in the chapter's `end` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## Commands
+
+Every terminal command used in the lessons, with a short explanation and a Copy button, is on the course commands pages: https://www.codepion.com/exercises/udemy-nextjs-course/
