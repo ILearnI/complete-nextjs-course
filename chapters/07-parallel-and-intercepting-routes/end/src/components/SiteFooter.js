@@ -1,0 +1,13 @@
+import Link from "next/link";
+import CurrentPath from "./CurrentPath";
+
+export default function SiteFooter() {
+  return (
+    <footer className="flex gap-6 border-t px-8 py-4 text-sm text-zinc-500">
+      <span>Trailhead</span>
+      <Link href="/privacy" prefetch={false}>Privacy</Link>
+      <Link href="/terms" prefetch={false}>Terms</Link>
+      <CurrentPath />
+    </footer>
+  );
+}

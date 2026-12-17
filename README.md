@@ -11,6 +11,9 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 4. Pages and Dynamic Routes | [start](chapters/04-pages-and-dynamic-routes/start) | [end](chapters/04-pages-and-dynamic-routes/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-04/) |
 | 5. Layouts and Route Groups | [start](chapters/05-layouts-and-route-groups/start) | [end](chapters/05-layouts-and-route-groups/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-05/) |
 | 6. Navigation and Redirects | [start](chapters/06-navigation-and-redirects/start) | [end](chapters/06-navigation-and-redirects/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-06/) |
+| 7. Parallel and Intercepting Routes | [start](chapters/07-parallel-and-intercepting-routes/start) | [end](chapters/07-parallel-and-intercepting-routes/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-07/) |
+| 8. Mini-Project: Route Skeleton | [start](chapters/08-mini-project-route-skeleton/start) | [end](chapters/08-mini-project-route-skeleton/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-08/) |
+| 9. Server Components | [start](chapters/09-server-components/start) | [end](chapters/09-server-components/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-09/) |
 
 More chapters are added as the course is published.
 
