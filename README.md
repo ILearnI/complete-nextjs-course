@@ -33,6 +33,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 26. Redirects, Progressive Enhancement and Uploads | [start](chapters/26-redirects-progressive-enhancement-and-uploads/start) | [end](chapters/26-redirects-progressive-enhancement-and-uploads/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-26/) |
 | 27. Security and the Review Form | [start](chapters/27-security-and-the-review-form/start) | [end](chapters/27-security-and-the-review-form/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-27/) |
 | 28. Testing Forms and Server Actions | [start](chapters/28-testing-forms-and-server-actions/start) | [end](chapters/28-testing-forms-and-server-actions/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-28/) |
+| 29. Mini-Project: Search and Reviews | [start](chapters/29-mini-project-search-and-reviews/start) | [end](chapters/29-mini-project-search-and-reviews/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-29/) |
 
 More chapters are added as the course is published.
 
