@@ -24,6 +24,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 17. Testing Foundations | [start](chapters/17-testing-foundations/start) | [end](chapters/17-testing-foundations/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-17/) |
 | 18. Fetching and Rendering Modes | [start](chapters/18-fetching-and-rendering-modes/start) | [end](chapters/18-fetching-and-rendering-modes/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-18/) |
 | 19. Caching with use cache | [start](chapters/19-caching-with-use-cache/start) | [end](chapters/19-caching-with-use-cache/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-19/) |
+| 20. Fetching Patterns | [start](chapters/20-fetching-patterns/start) | [end](chapters/20-fetching-patterns/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-20/) |
 
 More chapters are added as the course is published.
 
