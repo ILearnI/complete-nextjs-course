@@ -62,6 +62,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 55. AI Features | [start](chapters/55-ai-features/start) | [end](chapters/55-ai-features/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-55/) |
 | 56. Building and Deploying | [start](chapters/56-building-and-deploying/start) | [end](chapters/56-building-and-deploying/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-56/) |
 | 57. Operating in Production | [start](chapters/57-operating-in-production/start) | [end](chapters/57-operating-in-production/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-57/) |
+| 58. Capstone Part 1: Admin Foundations | [start](chapters/58-capstone-part-1-admin-foundations/start) | [end](chapters/58-capstone-part-1-admin-foundations/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-58/) |
 
 More chapters are added as the course is published.
 
