@@ -54,6 +54,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 47. Internationalization and Accessibility | [start](chapters/47-internationalization-and-accessibility/start) | [end](chapters/47-internationalization-and-accessibility/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-47/) |
 | 48. Measuring Performance | [start](chapters/48-measuring-performance/start) | [end](chapters/48-measuring-performance/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-48/) |
 | 49. Optimizing Performance | [start](chapters/49-optimizing-performance/start) | [end](chapters/49-optimizing-performance/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-49/) |
+| 50. Mini-Project: Launch-Ready Pages | [start](chapters/50-mini-project-launch-ready-pages/start) | [end](chapters/50-mini-project-launch-ready-pages/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-50/) |
 
 More chapters are added as the course is published.
 
