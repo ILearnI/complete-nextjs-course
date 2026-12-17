@@ -1,13 +1,24 @@
 # Chapter 2: Getting Started
 
-**Start code:** none. In lesson 2 you create the project yourself with `create-next-app`.
+Code for chapter 2 of The Complete Next.js 16 Bootcamp.
 
-**End code:** the `end` folder is the project as it stands after this chapter. It is the plain Next.js 16 starter named `trailhead`.
+- There is no start code: in this chapter you create the project yourself.
+- `end`: the project at the end of the chapter's lessons.
 
-To run it:
+The chapter's final challenge is not included, so you can try it yourself first.
+
+## Lessons in this chapter
+
+1. What Next.js is and why use it
+2. Create your first app
+3. A tour of the project files
+4. The dev server, Turbopack and build
+
+## Run it
+
+You need Node.js 20 or later. Open a terminal in the `start` or `end` folder and run:
 
 ```bash
-cd end
 npm install
 npm run dev
 ```
