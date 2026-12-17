@@ -8,6 +8,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 |---|---|---|---|
 | 2. Getting Started | none, you create the project | [end](chapters/02-getting-started/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-02/) |
 | 3. Your First Edits and the Project | [start](chapters/03-your-first-edits-and-the-project/start) | [end](chapters/03-your-first-edits-and-the-project/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-03/) |
+| 4. Pages and Dynamic Routes | [start](chapters/04-pages-and-dynamic-routes/start) | [end](chapters/04-pages-and-dynamic-routes/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-04/) |
 
 More chapters are added as the course is published.
 

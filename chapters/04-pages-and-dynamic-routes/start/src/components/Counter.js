@@ -1,0 +1,16 @@
+"use client";
+
+import { useState } from "react";
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <button
+      className="rounded-full bg-emerald-600 px-5 py-2 text-white"
+      onClick={() => setCount(count + 1)}
+    >
+      Saved trails: {count}
+    </button>
+  );
+}
