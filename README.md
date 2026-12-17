@@ -1,4 +1,4 @@
-# Complete Next.js: From Development to Production Testing
+# The Complete Next.js 16 Bootcamp
 
 The code from the video course, one folder per chapter. Each chapter folder has a README with what the chapter starts from and what it ends with.
 
