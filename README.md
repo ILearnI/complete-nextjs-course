@@ -49,6 +49,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 42. Mini-Project: Public Trails API | [start](chapters/42-mini-project-public-trails-api/start) | [end](chapters/42-mini-project-public-trails-api/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-42/) |
 | 43. The Cache Model and Invalidation | [start](chapters/43-the-cache-model-and-invalidation/start) | [end](chapters/43-the-cache-model-and-invalidation/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-43/) |
 | 44. Router Cache and Production Caching | [start](chapters/44-router-cache-and-production-caching/start) | [end](chapters/44-router-cache-and-production-caching/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-44/) |
+| 45. Testing Caching and Rendering | [start](chapters/45-testing-caching-and-rendering/start) | [end](chapters/45-testing-caching-and-rendering/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-45/) |
 
 More chapters are added as the course is published.
 
