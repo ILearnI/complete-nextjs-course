@@ -29,6 +29,7 @@ The code from the video course, one folder per chapter. Each chapter folder has 
 | 22. Errors and Instant Navigation | [start](chapters/22-errors-and-instant-navigation/start) | [end](chapters/22-errors-and-instant-navigation/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-22/) |
 | 23. Mini-Project: A Fast Trail Dashboard | [start](chapters/23-mini-project-a-fast-trail-dashboard/start) | [end](chapters/23-mini-project-a-fast-trail-dashboard/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-23/) |
 | 24. Server Actions and Validation | [start](chapters/24-server-actions-and-validation/start) | [end](chapters/24-server-actions-and-validation/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-24/) |
+| 25. Form State and Pending UI | [start](chapters/25-form-state-and-pending-ui/start) | [end](chapters/25-form-state-and-pending-ui/end) | [commands](https://www.codepion.com/exercises/udemy-nextjs-course/commands/chapter-25/) |
 
 More chapters are added as the course is published.
 
