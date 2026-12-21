@@ -82,3 +82,9 @@ Then open http://localhost:3000.
 ## Commands
 
 Every terminal command used in the lessons, with a short explanation and a Copy button, is on the course commands pages: https://www.codepion.com/exercises/udemy-nextjs-course/
+
+## License
+
+This code comes with the video course and is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+In plain words: you may use it to learn, to follow the course, to experiment and for personal projects. You may not use it commercially, for example to sell it, include it in a paid product or course, or use it in client work. Keep the `LICENSE` file with any copy you share.
